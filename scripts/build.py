@@ -128,7 +128,7 @@ def build_html(manifest):
         if not text: print(f'aviso: sem texto em "{s["title"]}"', file=sys.stderr)
         paras = "".join(f"      <p>{esc(p)}</p>\n" for p in text.split("\n\n") if p.strip())
         parts.append(
-            f'    <section class="work" id="{s["slug"]}">\n      <h2>{esc(s["title"])}</h2>\n{paras}'
+            f'    <section class="work{" band" if s.get("band") else ""}" id="{s["slug"]}">\n      <h2>{esc(s["title"])}</h2>\n{paras}'
             f'{render_featured(s, as_item(s["featured"]))}\n'
             f'{render_gallery(s, [as_item(g) for g in s["gallery"]])}\n    </section>')
     intro = manifest.get("intro", "").strip()

@@ -3,6 +3,7 @@
 @font-face{font-family:"Fira Sans";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/fira-sans-v18-latin-500.woff2") format("woff2")}
 @font-face{font-family:"Fira Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/fira-sans-v18-latin-700.woff2") format("woff2")}
 
+:root{--accent:#c00000;--band:#f0f0f0}
 *{box-sizing:border-box}
 html{font-size:100%}
 body{
@@ -19,6 +20,7 @@ header.site{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 header.site .who{font-weight:700}
 nav a{margin-right:1.25rem;text-decoration:none}
 nav a:last-child{margin-right:0}
+nav a[href="desdobramentos.html"]{color:var(--accent)}
 nav a[aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:.3em}
 
 h1{font-size:2rem;line-height:1.2;font-weight:700;margin:0 0 .5rem}
@@ -73,3 +75,6 @@ dialog#lightbox button[hidden]{display:none}
 @media (max-width:30rem){dialog#lightbox[open]{grid-template-columns:2.5rem 1fr 2.5rem}}
 .lead{font-size:1.375rem;line-height:1.55}
 @media (max-width:30rem){.lead{font-size:1.2rem}}
+
+/* Tarja de borda a borda */
+section.work.band{background:var(--band);padding:2.5rem 0;box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
