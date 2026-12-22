@@ -4,6 +4,13 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-22
+### Added
+- Página de desdobramentos com 5 tópicos (mídia destaque + galeria com lightbox), mídias otimizadas sem metadados (EXIF/GPS).
+- `scripts/build.py` e `content/desdobramentos.json`.
+### Removed
+- `scripts/encode-video.sh` (substituído por `build.py`).
+
 ## [0.2.0] - 2026-12-22
 ### Added
 - Versão web completa do projeto de pesquisa (texto, 4 imagens, cronograma, referências) e PDF para download.
