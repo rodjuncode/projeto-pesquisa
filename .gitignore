@@ -1,0 +1,4 @@
+.DS_Store
+*.swp
+# vídeos originais/brutos (só os codificados em assets/video/ vão ao repositório)
+/raw/
