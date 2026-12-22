@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-22
+### Changed
+- Tarja de Máquinas Sonham... em vermelho (mesmo do menu), com texto branco.
+
 ## [0.5.0] - 2026-12-22
 ### Changed
 - Item "Desdobramentos" do menu em vermelho.

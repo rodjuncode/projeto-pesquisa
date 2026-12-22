@@ -3,7 +3,7 @@
 @font-face{font-family:"Fira Sans";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/fira-sans-v18-latin-500.woff2") format("woff2")}
 @font-face{font-family:"Fira Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/fira-sans-v18-latin-700.woff2") format("woff2")}
 
-:root{--accent:#c00000;--band:#f0f0f0}
+:root{--accent:#c00000;--band:var(--accent)}
 *{box-sizing:border-box}
 html{font-size:100%}
 body{
@@ -77,4 +77,6 @@ dialog#lightbox button[hidden]{display:none}
 @media (max-width:30rem){.lead{font-size:1.2rem}}
 
 /* Tarja de borda a borda */
-section.work.band{background:var(--band);padding:2.5rem 0;box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+section.work.band{background:var(--band);color:#fff;padding:2.5rem 0;box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+section.work.band a{color:#fff}
+section.work.band :focus-visible{outline-color:#fff}
