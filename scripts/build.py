@@ -5,7 +5,7 @@ Uso:
   scripts/build.py --source "/caminho/Obras"   # processa mídias novas (pula as já feitas) e gera o HTML
   scripts/build.py --html-only                 # só regera o HTML (ex.: depois de editar textos)
 
-Item do manifesto pode ser {"file": "x.mp4", "low": true} para vídeos longos (960 px, qualidade menor).
+Item do manifesto pode ser {"file": "x.mp4", "low": true, "poster_at": 1, "alt": "...", "caption": "..."} para vídeos longos (960 px, qualidade menor).
 
 Mídias (saída em assets/media/<slug>/), sem metadados (EXIF/GPS removidos):
   imagem -> <stem>.jpg (lado maior <= 1800 px) + <stem>-thumb.jpg (480x480, recorte)
@@ -37,7 +37,7 @@ def probe(path):
 def fit(n):  # limita o lado maior a n px, mantendo proporção
     return f"scale='if(gt(iw,ih),min({n},iw),-2)':'if(gt(iw,ih),-2,min({n},ih))'"
 
-def process(src: Path, dst: Path, low=False):
+def process(src: Path, dst: Path, low=False, poster_at=1):
     stem, ext = src.stem, src.suffix.lower()
     dst.mkdir(parents=True, exist_ok=True)
     if ext in IMG_EXT:
@@ -59,7 +59,7 @@ def process(src: Path, dst: Path, low=False):
             ff("-i", str(mp4), "-map_metadata", "-1", "-c:v", "libvpx-vp9", "-crf", "38" if low else "34", "-b:v", "0",
                "-row-mt", "1", "-cpu-used", "2", "-c:a", "libopus", "-b:a", "96k", str(webm))
         if not poster.exists():
-            ff("-ss", "1", "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(poster))
+            ff("-ss", str(poster_at), "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(poster))
     else:
         sys.exit(f"formato não suportado: {src}")
 
@@ -73,7 +73,7 @@ def build_media(manifest, source: Path):
             if not src.exists():
                 sys.exit(f"não encontrado: {src}")
             print("→", s["slug"], name, flush=True)
-            process(src, OUT / s["slug"], item.get("low", False))
+            process(src, OUT / s["slug"], item.get("low", False), item.get("poster_at", 1))
 
 def esc(t): return html.escape(t, quote=True)
 

@@ -6,13 +6,31 @@
       "title": "Explorações Estéticas",
       "folder": "Explorações",
       "text": "Criação de pequenos painéis de controle físicos, de ordem puramente estéticas. Investigo as composições visuais, o háptico nos componentes, os sons possíveis. Não há máquinas por trás, exceto as que regem micro-interações: bipes, flashes, etc. Acidentalmente, as manchas de spray de tinta deixadas pelos painéis se acumulam e me interessam também.",
-      "featured": "20261222_085913.jpg",
+      "featured": {
+        "file": "20261222_085913.jpg",
+        "alt": "Sete pequenos painéis de controle de papel e papelão, vermelhos, verdes e pretos, com botões, LEDs, furos e controles, dispostos sobre uma mesa de madeira."
+      },
       "gallery": [
-        "20261222_090631.jpg",
-        "20261222_090707.jpg",
-        "20261222_090736.jpg",
-        "20261222_090759.jpg",
-        "knob-simples.mp4"
+        {
+          "file": "20261222_090631.jpg",
+          "alt": "Mancha de tinta spray preta, vermelha e branca sobre papel amassado, com o retângulo vazado de um painel no centro."
+        },
+        {
+          "file": "20261222_090707.jpg",
+          "alt": "Papel amassado com manchas de spray vermelho e branco, deixando no centro a marca de um painel retangular e pequenos círculos."
+        },
+        {
+          "file": "20261222_090736.jpg",
+          "alt": "Marca de spray vermelho, preto e branco de um painel com fileiras de furos alongados e círculos, sobre papel amassado."
+        },
+        {
+          "file": "20261222_090759.jpg",
+          "alt": "Papel metalizado amassado com manchas de spray azul, vermelho e preto em formas retangulares e triangulares."
+        },
+        {
+          "file": "knob-simples.mp4",
+          "alt": "Vídeo: uma mão gira o botão metálico de um pequeno painel quadrado, emoldurado em madeira escura, sobre uma mesa."
+        }
       ]
     },
     {
@@ -20,14 +38,36 @@
       "title": "Máquinas Sonham com Frutas Elétricas?",
       "folder": "Máquinas Sonham com Frutas Elétricas?",
       "text": "A máquina mimetiza uma planta. Os painéis solares captam a luz, como folhas, e fazem o mecanismo imprimir frutas em um papel térmico. Essas frutas não existem. São geradas pela própria máquina, através de um modelo de IA especializado nisso: sonhar frutas elétricas que nunca se repetem. Os espectadores são convidados a acessarem um site para \"consumir\" essas frutas. Ao consumi-las, elas são apagadas do servidor para sempre.",
-      "featured": "demo-mscfe.mp4",
+      "featured": {
+        "file": "demo-mscfe.mp4",
+        "alt": "Vídeo: escultura em forma de planta, feita de fios coloridos e pequenos painéis solares, sobre uma caixa vermelha com painel de LEDs e uma saída de papel térmico.",
+        "poster_at": 8
+      },
       "gallery": [
-        "20261207_181408_preview.jpeg",
-        "20261208_205436_preview.jpeg",
-        "20261208_205453_preview.jpeg",
-        "20261208_205512_preview.jpeg",
-        "20261208_205552_preview.jpeg",
-        "20261220_191520_preview.jpeg"
+        {
+          "file": "20261207_181408_preview.jpeg",
+          "alt": "Mão segura a placa de alumínio da máquina, com um interruptor de alavanca, LEDs verdes, amarelos e vermelhos e uma fenda de saída de papel; ao fundo, os fios e painéis solares da planta."
+        },
+        {
+          "file": "20261208_205436_preview.jpeg",
+          "alt": "A máquina inteira: uma caixa metálica com painel de LEDs, da qual sobe um emaranhado de fios coloridos com pequenos painéis solares; no chão, um rolo de papel impresso com frutas."
+        },
+        {
+          "file": "20261208_205453_preview.jpeg",
+          "alt": "Duas mãos mostram a tira de papel térmico impressa com imagens escuras de frutas cortadas, que nunca existiram; ao fundo, a máquina."
+        },
+        {
+          "file": "20261208_205512_preview.jpeg",
+          "alt": "Detalhe da tira de papel térmico com frutas impressas, segurada diante da máquina."
+        },
+        {
+          "file": "20261208_205552_preview.jpeg",
+          "alt": "Mão segura o papel térmico com uma fruta impressa, em frente à caixa metálica da máquina."
+        },
+        {
+          "file": "20261220_191520_preview.jpeg",
+          "alt": "Tiras de papel térmico sobre uma mesa, ao lado de um teclado, com fileiras de frutas impressas em preto."
+        }
       ]
     },
     {
@@ -35,14 +75,24 @@
       "title": "Metareflexo",
       "folder": "Metareflexo",
       "text": "Um espelho laranja ordinário de parede vira uma máquina onde o espectador tenta se achar no universo digital. Uma série de pontos se aglutina em torno da malha facial de quem observa, e ao ativar controles ele interage em como esses pontos se organizam e reagem a seu próprio rosto.",
-      "featured": "metareflexo-1.mp4",
+      "featured": {
+        "file": "metareflexo-1.mp4",
+        "alt": "Vídeo: espelho de parede de moldura laranja, fixado em uma tábua verde, exibe pontos luminosos que se aglutinam em torno de um rosto."
+      },
       "gallery": [
         {
           "file": "20261220_175521.mp4",
-          "low": true
+          "low": true,
+          "alt": "Vídeo mais longo do espelho laranja em funcionamento, fixado na tábua verde, com computadores e cabos ao fundo."
         },
-        "20261220_175740.jpg",
-        "20261220_175811.jpg"
+        {
+          "file": "20261220_175740.jpg",
+          "alt": "O espelho de moldura laranja preso a uma tábua verde descascada, de lado, com monitores, cabos e uma placa eletrônica ao fundo; a tela está escura."
+        },
+        {
+          "file": "20261220_175811.jpg",
+          "alt": "O mesmo espelho laranja mostrando uma nuvem de pontos verdes com o contorno de um rosto."
+        }
       ]
     },
     {
@@ -50,7 +100,10 @@
       "title": "Painel de Autocontrole",
       "folder": "Painel de Autocontrole",
       "text": "Blisteres de remédios controlados para ansiedade, de consumo do próprio artista, são adaptados para serem utilizados como lentes para LEDs, formando uma espécie de display. Componentes de interação permitem o espectador brincar com o comportamento desse display, exercendo um controle fútil.",
-      "featured": "20261222_090326.jpg",
+      "featured": {
+        "file": "20261222_090326.jpg",
+        "alt": "Placa de acrílico branco com uma tira transparente de blíster de remédio sobre LEDs, formando um display, e dois botões giratórios pretos, sobre mesa de madeira."
+      },
       "gallery": []
     },
     {
@@ -58,7 +111,10 @@
       "title": "Abacaswitch",
       "folder": "Abacaswitch",
       "text": "Como seria uma fruta composta por componentes de interface? Que outros objetos cotidianos poderíamos imaginar representados como interfaces inúteis?",
-      "featured": "20261222_091354.jpg",
+      "featured": {
+        "file": "20261222_091354.jpg",
+        "alt": "Mão segura um objeto cinza de formato ovoide, de faces triangulares perfuradas por furos redondos, com interruptores de alavanca metálicos presos à superfície."
+      },
       "gallery": []
     }
   ]

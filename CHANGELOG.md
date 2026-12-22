@@ -4,6 +4,11 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-22
+### Changed
+- Descrições (alt) de todas as imagens e vídeos; poster do vídeo de Máquinas Sonham... trocado (o quadro inicial era preto).
+- `build.py`: opção `poster_at` por vídeo.
+
 ## [0.4.0] - 2026-12-22
 ### Added
 - Parágrafo introdutório (fonte maior) na página de desdobramentos.
