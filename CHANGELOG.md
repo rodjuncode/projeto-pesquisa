@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-22
+### Added
+- Parágrafo de Explorações Estéticas.
+
 ## [0.3.2] - 2026-12-22
 ### Changed
 - Seção "Explorações" renomeada para "Explorações Estéticas" e movida para o topo (âncora `#exploracoes-esteticas`).
