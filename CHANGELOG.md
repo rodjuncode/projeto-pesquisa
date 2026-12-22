@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-22
+### Added
+- Parágrafo de Máquinas Sonham com Frutas Elétricas?
+
 ## [0.3.3] - 2026-12-22
 ### Added
 - Parágrafo de Explorações Estéticas.
