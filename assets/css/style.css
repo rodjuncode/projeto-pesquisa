@@ -36,3 +36,17 @@ figcaption{font-size:.95rem;margin-top:.5rem}
 footer{border-top:1px solid #000;margin-top:4rem;padding-top:1rem;font-size:.95rem}
 @media (max-width:30rem){body{font-size:1.0625rem}h1{font-size:1.65rem}}
 @media print{.wrap{max-width:none}nav,.download{display:none}}
+
+h1 .sub{display:block;font-size:1.25rem;font-weight:400;margin-top:.5rem}
+.refs p{padding-left:1.5rem;text-indent:-1.5rem}
+ul{padding-left:1.25rem;margin:0 0 1rem}
+li{margin-bottom:.5rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:1rem}
+th,td{border:1px solid #000;padding:.4rem .6rem;text-align:center}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:700}
+.note{font-size:.95rem;border-top:1px solid #000;margin-top:3rem;padding-top:1rem}
+figure.sketch img{max-width:32rem;margin:0 auto}
+tbody th{font-weight:400;text-align:left}
+h3{font-size:1.1rem;font-weight:500;margin:1.5rem 0 .5rem}
