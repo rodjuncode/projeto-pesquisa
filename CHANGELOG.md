@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-22
+### Changed
+- Seção "Explorações" renomeada para "Explorações Estéticas" e movida para o topo (âncora `#exploracoes-esteticas`).
+
 ## [0.3.1] - 2026-12-22
 ### Changed
 - Explorações: destaque passa a ser a primeira foto; o vídeo `knob-simples` vai para a galeria.
