@@ -23,7 +23,10 @@
       "text": "",
       "featured": "metareflexo-1.mp4",
       "gallery": [
-        {"file": "20261220_175521.mp4", "low": true},
+        {
+          "file": "20261220_175521.mp4",
+          "low": true
+        },
         "20261220_175740.jpg",
         "20261220_175811.jpg"
       ]
@@ -33,13 +36,13 @@
       "title": "Explorações",
       "folder": "Explorações",
       "text": "",
-      "featured": "knob-simples.mp4",
+      "featured": "20261222_085913.jpg",
       "gallery": [
-        "20261222_085913.jpg",
         "20261222_090631.jpg",
         "20261222_090707.jpg",
         "20261222_090736.jpg",
-        "20261222_090759.jpg"
+        "20261222_090759.jpg",
+        "knob-simples.mp4"
       ]
     },
     {

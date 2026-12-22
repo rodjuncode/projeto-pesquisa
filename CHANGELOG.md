@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-22
+### Changed
+- Explorações: destaque passa a ser a primeira foto; o vídeo `knob-simples` vai para a galeria.
+
 ## [0.3.0] - 2026-12-22
 ### Added
 - Página de desdobramentos com 5 tópicos (mídia destaque + galeria com lightbox), mídias otimizadas sem metadados (EXIF/GPS).
