@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.3.7] - 2026-12-22
+### Added
+- Parágrafo de Abacaswitch.
+
 ## [0.3.6] - 2026-12-22
 ### Added
 - Parágrafo de Painel de Autocontrole.
