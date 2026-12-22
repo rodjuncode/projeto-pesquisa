@@ -4,6 +4,10 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-22
+### Added
+- Parágrafo introdutório (fonte maior) na página de desdobramentos.
+
 ## [0.3.7] - 2026-12-22
 ### Added
 - Parágrafo de Abacaswitch.

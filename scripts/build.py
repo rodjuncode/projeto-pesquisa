@@ -132,7 +132,7 @@ def build_html(manifest):
             f'{render_featured(s, as_item(s["featured"]))}\n'
             f'{render_gallery(s, [as_item(g) for g in s["gallery"]])}\n    </section>')
     intro = manifest.get("intro", "").strip()
-    intro_html = "".join(f"    <p>{esc(p)}</p>\n" for p in intro.split("\n\n") if p.strip())
+    intro_html = "".join(f'    <p class="lead">{esc(p)}</p>\n' for p in intro.split("\n\n") if p.strip())
     out = TEMPLATE.replace("<!--INTRO-->", intro_html).replace("<!--SECTIONS-->", "\n\n".join(parts))
     (ROOT / "desdobramentos.html").write_text(out, encoding="utf-8")
     print("desdobramentos.html gerado")
